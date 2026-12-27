@@ -1,0 +1,27 @@
+ Données brutes et transformées (stockées sur AWS S3)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+ Secrets & identifiants AWS
+.env
+.env.*
+*.pem
+*.key
+aws_credentials*
+.aws/
+credentials.csv
+# Environnement Python & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+ Fichiers temporaires Windows / Office / OS
+~$*
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
